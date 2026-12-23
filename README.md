@@ -13,4 +13,4 @@ Download multiple videos at once from TikTok, Instagram, Kwai, YouTube and more 
 - Free, fast, no watermark
 
 ### Contact
-Web app development / website development ke liye rabta karein: https://omnigrab-15ow.onrender.com/contact.html
+For web app development / website development, contact: https://omnigrab-15ow.onrender.com/contact.html
